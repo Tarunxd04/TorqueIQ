@@ -27,13 +27,13 @@ It provides interactive dashboards, voyage planning tools, route comparisons, fl
 
 ### 1. Fleet Intelligence
 
+<p align="center">
+<img width="1887" height="890" alt="image" src="https://github.com/user-attachments/assets/0a7a98c9-8d40-4d56-bae0-8df35d2d91ec" />
+</p>
 - Interactive fleet overview.
 - Vessel information and performance indicators.
 - Fleet efficiency monitoring.
 - Vessel status and operational insights.
-<p align="center">
-<img width="1887" height="890" alt="image" src="https://github.com/user-attachments/assets/0a7a98c9-8d40-4d56-bae0-8df35d2d91ec" />
-</p>
 
 ### 2. Voyage Planning
 <p align="center">
