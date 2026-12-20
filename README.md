@@ -31,8 +31,14 @@ It provides interactive dashboards, voyage planning tools, route comparisons, fl
 - Vessel information and performance indicators.
 - Fleet efficiency monitoring.
 - Vessel status and operational insights.
+<p align="center">
+<img width="1887" height="890" alt="image" src="https://github.com/user-attachments/assets/0a7a98c9-8d40-4d56-bae0-8df35d2d91ec" />
+</p>
 
 ### 2. Voyage Planning
+<p align="center">
+  <img width="1902" height="886" alt="image" src="https://github.com/user-attachments/assets/c30fde99-6a1c-4a3a-83c4-9713166244ce" />
+</p>
 
 - Configure voyage parameters.
 - Compare alternative voyage strategies.
@@ -41,47 +47,62 @@ It provides interactive dashboards, voyage planning tools, route comparisons, fl
 - Explore optimization recommendations.
 
 ### 3. Route Intelligence
-
+<p align="center">
+  <img width="1900" height="883" alt="image" src="https://github.com/user-attachments/assets/7f4d856a-22ae-44c3-9004-1677781af965" />
+</p>
 - Interactive maritime route visualization.
 - Route corridor comparisons.
 - Distance and efficiency analysis.
 - Port-to-port voyage exploration.
 
 ### 4. Weather Intelligence
-
+<p align="center">
+  <img width="1897" height="850" alt="image" src="https://github.com/user-attachments/assets/bcdac3b8-0a87-4cc8-890a-73af35652656" />
+</p>
 - Ocean weather visualization.
 - Weather condition indicators.
 - Simulated forecast timelines.
 - Weather-related voyage considerations.
 
 ### 5. Speed & Propulsion Optimization
-
+<p align="center">
+  <img width="1900" height="888" alt="image" src="https://github.com/user-attachments/assets/fcd4600d-7b20-4c0b-81f5-260e3c4215f9" />
+</p>
 - Speed-performance analysis.
 - Fuel-efficiency comparisons.
 - Voyage optimization calculations.
 - Operational performance visualization.
 
 ### 6. What-If Simulator
-
+<p align="center">
+  <img width="1897" height="871" alt="image" src="https://github.com/user-attachments/assets/5883a27d-b38c-40fc-8dd9-3fe64a707436" />
+</p>
 Experiment with different voyage conditions and operational parameters.
 
 Explore how changes in speed, cargo, fuel prices, and weather assumptions affect voyage outcomes.
 
 ### 7. Carbon Analytics
+<p align="center">
+  <img width="1897" height="887" alt="image" src="https://github.com/user-attachments/assets/6878f6dc-07ed-4461-9d22-bc7c62aa8bbc" />
 
+</p>
 - Fuel-related CO₂ estimation.
 - Fleet sustainability indicators.
 - Carbon intensity analysis.
 - Environmental performance visualization.
 
 ### 8. Cargo Management
-
+<p align="center">
+  <img width="1900" height="886" alt="image" src="https://github.com/user-attachments/assets/2f7de230-c457-4382-8ee1-0ba41978fe0f" />
+</p>
 - Cargo classification.
 - Cargo-related information.
 - Capacity and handling considerations.
 
 ### 9. Analytics & Reporting
-
+<p align="center">
+  <img width="1901" height="887" alt="image" src="https://github.com/user-attachments/assets/a04cc09c-41b4-475a-b566-81beddd41054" />
+</p>
 - Fleet performance trends.
 - Fuel and emissions analytics.
 - Voyage and carbon reporting.
@@ -93,7 +114,9 @@ Explore how changes in speed, cargo, fuel prices, and weather assumptions affect
 - User profiles.
 - Saved voyage plans.
 - Application preferences.
-
+<p align="center">
+  <img width="1901" height="887" alt="image" src="https://github.com/user-attachments/assets/257eddbc-8316-4eb8-953a-cd0de6b46302" />
+</p>
 ---
 
 ## Technology Stack
